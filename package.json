@@ -11,7 +11,7 @@
   "version": "44.0.0",
   "type": "module",
   "engines": {
-    "node": ">=22.18.0"
+    "node": ">=22.24.0"
   },
   "repository": {
     "type": "git",
@@ -112,7 +112,7 @@
     "@types/chai": "^5.2.3",
     "@types/jest": "^30.0.0",
     "@types/mocha": "^10.0.10",
-    "@types/node": "^22.17.1",
+    "@types/node": "^22.20.8",
     "@types/yargs": "^17.0.35",
     "@typescript-eslint/eslint-plugin": "^7.18.0",
     "@typescript-eslint/parser": "^7.18.0",
@@ -139,5 +139,5 @@
     "yargs": "^17.7.3",
     "zod": "^4.6.7"
   },
-  "packageManager": "pnpm@10.28.0"
+  "packageManager": "pnpm@10.34.10"
 }
